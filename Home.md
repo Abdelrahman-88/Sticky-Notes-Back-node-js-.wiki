@@ -14,3 +14,4 @@
 * nanoid
 * nodemailer
 * pdfkit
+* stripe
